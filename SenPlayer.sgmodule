@@ -4,4 +4,4 @@
 #!arguments-desc=Emby 流量走的策略组
 
 [Rule]
-RULE-SET,https://raw.githubusercontent.com/yangyuanpeng720/List/main/SenPlayer,{{{policy}}},update-interval=43200
+RULE-SET,https://raw.githubusercontent.com/yangyuanpeng720/List/main/SenPlayer,{{{policy}}},update-interval=86400
