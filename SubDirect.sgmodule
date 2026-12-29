@@ -1,5 +1,6 @@
-#!name=SubDirect
+#!name=机场模块
 #!desc=机场订阅地址直连更新
+#!icon=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Airport.png
 
 [Rule]
 RULE-SET,https://raw.githubusercontent.com/yangyuanpeng720/List/main/SubDirect.list,DIRECT,update-interval=86400
