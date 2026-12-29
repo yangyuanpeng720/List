@@ -5,4 +5,8 @@
 #!arguments-desc=Emby 流量走的策略组
 
 [Rule]
-RULE-SET,https://raw.githubusercontent.com/yangyuanpeng720/List/main/SenPlayer,{{{policy}}},update-interval=86400
+DOMAIN-SUFFIX,ash.yt,{{{policy}}}
+DOMAIN-SUFFIX,yuchu.tv,{{{policy}}}
+DOMAIN-SUFFIX,emby1.5671234.xyz,{{{policy}}}
+DOMAIN-SUFFIX,link00.okemby.org,{{{policy}}}
+DOMAIN-SUFFIX,cloudflarestorage.com,{{{policy}}}

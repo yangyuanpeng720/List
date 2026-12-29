@@ -3,4 +3,7 @@
 #!icon=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Airport.png
 
 [Rule]
-RULE-SET,https://raw.githubusercontent.com/yangyuanpeng720/List/main/SubDirect.list,DIRECT,update-interval=86400
+DOMAIN-SUFFIX,flowaccess.org,DIRECT
+DOMAIN-SUFFIX,no-mad-sub.one,DIRECT
+DOMAIN-SUFFIX,dasho.pqjc.site,DIRECT
+DOMAIN-SUFFIX,xn--9kqs1lo79d.cc,DIRECT
