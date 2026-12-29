@@ -1,0 +1,7 @@
+#!name=SenPlayer
+#!desc=Emby 域名走香港优选
+#!arguments=policy:香港优选
+#!arguments-desc=Emby 流量走的策略组
+
+[Rule]
+RULE-SET,https://raw.githubusercontent.com/yangyuanpeng720/List/main/SenPlayer,{{{policy}}},update-interval=43200
