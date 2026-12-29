@@ -1,4 +1,4 @@
-#!name=影视模块
+#!name=追剧不迷路
 #!desc=看剧专用通道，Emby 的流量全给我滚去香港，别在日本偷跑
 #!icon=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Emby.png
 #!arguments=policy:香港优选
